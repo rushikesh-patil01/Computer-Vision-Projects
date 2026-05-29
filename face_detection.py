@@ -2,7 +2,7 @@ import cv2
 
 # Load face detector
 faceCascade = cv2.CascadeClassifier(
-    "D:\DS\Project\Bot_Makers\haarcascade\haarcascade_frontalface_default.xml"
+    "D:\DS\Project\Computer-Vision-Projects\haarcascade\haarcascade_frontalface_default.xml"
 )
 
 # Open webcam
